@@ -1,0 +1,54 @@
+[
+  {
+    "tbl": "customers",
+    "cnt": 151
+  },
+  {
+    "tbl": "orders",
+    "cnt": 192
+  },
+  {
+    "tbl": "payments",
+    "cnt": 181
+  },
+  {
+    "tbl": "prescriptions",
+    "cnt": 167
+  },
+  {
+    "tbl": "frames",
+    "cnt": 14
+  },
+  {
+    "tbl": "lenses",
+    "cnt": 9
+  },
+  {
+    "tbl": "contact_lenses",
+    "cnt": 1
+  },
+  {
+    "tbl": "loose_items",
+    "cnt": 31
+  },
+  {
+    "tbl": "daily_expenses",
+    "cnt": 31
+  },
+  {
+    "tbl": "family_members",
+    "cnt": 25
+  },
+  {
+    "tbl": "settings",
+    "cnt": 7
+  },
+  {
+    "tbl": "users",
+    "cnt": 1
+  },
+  {
+    "tbl": "activity_logs",
+    "cnt": 593
+  }
+]
